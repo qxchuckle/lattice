@@ -16,7 +16,7 @@ Lattice 会向支持 commands 的 agent 注入一组工作流命令。它们是 
 |---|---|---|---|
 | `/lattice/context` | 快速拿到项目或任务上下文 | [project-context.md] | `context.md` |
 | `/lattice/keep` | 保持 Lattice 工作流的轻量提示器，可在单窗口连续对话时频繁使用；快速核对任务身份 / 工作流约束 / spec 清单 / PRD 范围 / 漂移；默认一行简报；参数可附加用户后续请求 | [SKILL.md] + [lattice-rules.md] | `keep.md` |
-| `/lattice/task/query` | 查询项目情况 / 任务进展 / 历史完成情况（**只读**） | [project-context.md] + [task-workflows.md] | `task/query.md` |
+| `/lattice/task/query` | 查询项目或任务事实，或用适用规范与历史任务回答判断类问题（**只读**） | [project-context.md] + [spec-workflows.md] + [task-workflows.md] | `task/query.md` |
 | `/lattice/task/design` | 讨论方案 / 分析设计而不动代码 | [task-workflows.md#任务模式：design vs implementation] | `task/design.md` |
 | `/lattice/task/start` | 开始实施任务并同步上下文 | [task-workflows.md] + [spec-workflows.md] + [project-context.md] | `task/start.md` |
 | `/lattice/task/fast-start` | 以轻量模式开始工作（获取上下文和 spec，不创建任务 / PRD / checkpoint） | [fast-start-workflows.md] + [project-context.md] + [spec-workflows.md] | `task/fast-start.md` |

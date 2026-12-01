@@ -16,7 +16,7 @@ When to read: a command starting with `/lattice/` is received / you need to look
 |---|---|---|---|
 | `/lattice/context` | quickly get project or task context | [project-context.md] | `context.md` |
 | `/lattice/keep` | a lightweight reminder that keeps the Lattice workflow in view; can be used frequently during long single-window conversations; quickly verifies task identity / workflow constraints / spec list / PRD scope / drift; one-line briefing by default; arguments may append the user's follow-up request | [SKILL.md] + [lattice-rules.md] | `keep.md` |
-| `/lattice/task/query` | query project status / task progress / past completion (**read-only**) | [project-context.md] + [task-workflows.md] | `task/query.md` |
+| `/lattice/task/query` | look up project or task facts, or answer evaluative questions using applicable specs and past tasks (**read-only**) | [project-context.md] + [spec-workflows.md] + [task-workflows.md] | `task/query.md` |
 | `/lattice/task/design` | discuss solutions / analyze design without touching code | [task-workflows.md#task-modes-design-vs-implementation] | `task/design.md` |
 | `/lattice/task/start` | start implementing a task and sync context | [task-workflows.md] + [spec-workflows.md] + [project-context.md] | `task/start.md` |
 | `/lattice/task/fast-start` | start working in lightweight mode (fetch context and specs, without creating a task / PRD / checkpoint) | [fast-start-workflows.md] + [project-context.md] + [spec-workflows.md] | `task/fast-start.md` |
